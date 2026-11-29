@@ -1,54 +1,33 @@
-# أمين سعد | Amin Saad - الموقع الشخصي
+# Amin Saad | أمين سعد
 
-مرحباً! أنا أمين سعد، هكر أخلاقي ومطور تطبيقات من مصر.  
-ده الموقع الشخصي بتاعي، واللي بيعرض شغلي ومشاريعي في الأمن السيبراني وتطوير التطبيقات وبرمجة الألعاب.
+موقع البورتفوليو الشخصي لأمين سعد (AminVZD)، طالب ومطور مهتم بتطوير التطبيقات والأمن السيبراني والتقنيات الحديثة من سوهاج، مصر.
 
----
+## الموقع
+https://amin772025.github.io
 
-## 🔗 الموقع
-[https://amin772025.github.io](https://amin772025.github.io)
+## أقسام الموقع
+- الرئيسية والتعريف
+- المشاريع والتطبيقات
+- الأدوات التقنية
+- لغات البرمجة
+- المقالات
+- الأسئلة الشائعة
+- نبذة ومهارات
 
----
+## مشاريع مختارة
+- Taheil | تأهيل — https://tahil.apk.com
+- Lumi Academy — https://lumi-academy.abasthan.app
+- HemoGlow / DoseMate
+- Vixo
+- Akdar | أقدر
+- MARS//GUIDE — مشروع مرتبط بـ NASA Space Apps 2026
+- مشاريع بوتات وأدوات Python وNode.js
 
-## 🛠️ التقنيات المستخدمة
-- HTML5
-- CSS3 (Tailwind CSS)
-- JavaScript
-- GitHub Pages
+## التقنيات
+HTML · CSS · Tailwind CSS · JavaScript · GitHub Pages
 
----
+## التواصل
+- Instagram: https://www.instagram.com/amin_vzd
+- Telegram: https://t.me/A_VZD
 
-## 📂 محتويات الموقع
-- **الصفحة الرئيسية**: مقدمة عني ومجالاتي.
-- **مشاريعي**: عرض لمشاريعي زي Hacker School، Hemo Glow، RONY BOT.
-- **من أنا**: السيرة الذاتية والمهارات.
-- **المقالات**: مقالات في الأمن السيبراني.
-- **الأدوات**: أدوات اختبار الاختراق.
-- **لغات البرمجة**: لغات البرمجة في الأمن السيبراني.
-- **الأسئلة الشائعة**: أسئلة وأجوبة عني وعن المجال.
-
----
-
-## 📌 روابط مهمة
-- [ويكيبيديا](https://arz.wikipedia.org/wiki/%D8%A3%D9%85%D9%8A%D9%86_%D8%B3%D8%B9%D8%AF)
-- [ويكيداتا](https://www.wikidata.org/wiki/Q140301495)
-- [GitHub](https://github.com/amin772025)
-- [LinkedIn](https://www.linkedin.com/in/amin-saad-7577783a8)
-- [Telegram](https://t.me/A_VZD)
-
----
-
-## 📝 التحديثات القادمة
-- إضافة المزيد من المقالات.
-- تطوير واجهة الموقع.
-- إضافة مشاريع جديدة.
-
----
-
-## 📬 التواصل
-- **تيليجرام**: [A_VZD](https://t.me/A_VZD)
-- **إيميل**: `vzdamin@gmail.com`
-
----
-
-© 2026 أمين سعد (AminVZD)
+© 2026 Amin Saad (AminVZD)
