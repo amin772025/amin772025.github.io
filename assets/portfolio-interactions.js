@@ -11,7 +11,8 @@
   'languages.html':{image:'languages.svg',label:'LANGUAGES / TECHNOLOGY STACK'},
   'articles.html':{image:'articles.svg',label:'FIELD NOTES / KNOWLEDGE'},
   'faq.html':{image:'faq.svg',label:'QUESTIONS / CLEAR ANSWERS'},
-  'about.html':{image:'about.svg',label:'ABOUT / THE PERSON BEHIND THE WORK'}
+  'about.html':{image:'about.svg',label:'ABOUT / THE PERSON BEHIND THE WORK'},
+  'certifications.html':{image:'certifications.svg',label:'CREDENTIALS / LEARNING / ACHIEVEMENTS'}
  };
  const art=pageArt[current]||pageArt['index.html'];
  const makeImage=()=>{const img=document.createElement('img');img.src='assets/covers/'+art.image;img.alt='';img.decoding='async';img.loading=current==='index.html'?'eager':'lazy';return img;};
