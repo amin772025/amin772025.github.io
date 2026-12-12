@@ -1,0 +1,2 @@
+Trigger integration of the optimized certificate images into assets/certificates/.
+The source archive is 2-aminvzd-certificates-optimized.zip.
