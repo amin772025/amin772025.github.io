@@ -1,8 +1,7 @@
 # Amin Saad | أمين سعد
 # Official portfolio: https://amin772025.github.io/
-# Student developer interested in software development, Android apps, and cybersecurity.
+# Official profile of Amin Saad (AminVZD), a student developer focused on Android applications, web products and software engineering.
 # Location: Sohag, Egypt
-# Birth year: 2010
 
 ## Main pages
 - Home: https://amin772025.github.io/
