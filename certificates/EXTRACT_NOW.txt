@@ -1,1 +1,1 @@
-Re-run integration of optimized certificate assets. Source archive: certificates/2-aminvzd-certificates-optimized.zip
+Re-run integration after the latest optimized certificate archive upload (2026-12-13).
