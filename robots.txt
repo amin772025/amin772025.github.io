@@ -174,7 +174,6 @@ Disallow: /temp/
 # 9. ملفات Sitemap (ضرورية للفهرسة)
 # ============================================
 Sitemap: https://amin772025.github.io/sitemap.xml
-Sitemap: https://amin772025.github.io/sitemap-index.xml
 
 # ============================================
 # 10. توجيهات الزحف (Crawl-delay)
