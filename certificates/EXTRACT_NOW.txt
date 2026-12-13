@@ -1,1 +1,1 @@
-Re-run integration after the latest optimized certificate archive upload (2026-12-13).
+Re-run certificate integration using both archives, including 1-AminVZD-new-certificates.zip.
