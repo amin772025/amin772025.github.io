@@ -23,13 +23,22 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          ARCHIVE="certificates/2-aminvzd-certificates-optimized.zip"
-          test -f "$ARCHIVE"
-          mkdir -p /tmp/aminvzd-certificates
-          unzip -oq "$ARCHIVE" "assets/certificates/*.webp" -d /tmp/aminvzd-certificates
-          mkdir -p assets/certificates
-          cp /tmp/aminvzd-certificates/assets/certificates/*.webp assets/certificates/
+          mkdir -p /tmp/aminvzd-certificates assets/certificates
+          for ARCHIVE in certificates/2-aminvzd-certificates-optimized.zip certificates/1-AminVZD-new-certificates.zip; do
+            if [ -f "$ARCHIVE" ]; then
+              echo "Extracting $ARCHIVE"
+              unzip -oq "$ARCHIVE" "assets/certificates/*.webp" -d /tmp/aminvzd-certificates || true
+            else
+              echo "Archive not found: $ARCHIVE"
+            fi
+          done
+          if compgen -G "/tmp/aminvzd-certificates/assets/certificates/*.webp" > /dev/null; then
+            cp /tmp/aminvzd-certificates/assets/certificates/*.webp assets/certificates/
+          fi
           echo "Integrated $(find assets/certificates -maxdepth 1 -name '*.webp' | wc -l) WebP certificate images."
+          for IMAGE in $(grep -oE 'assets/certificates/[A-Za-z0-9._-]+\.webp' certifications.html | sort -u); do
+            test -f "$IMAGE" || { echo "Missing referenced certificate image: $IMAGE"; exit 1; }
+          done
 
       - name: Commit certificate images
         shell: bash
